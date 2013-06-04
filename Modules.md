@@ -18,7 +18,10 @@ Slides.modules.url = true;
 
 ### Title
 * Creates and updates browser window title
-* Default configuration: `Slides.modules.title = "(%n) %t";`
+* Default configuration:
+```js
+Slides.modules.title = "(%n) %t";
+```
 * Available template replacements:
   * `%t` = Presentation title
   * `%s` = Current slide's title
@@ -61,6 +64,7 @@ Slides.modules.skin = "default";
 ```js
 Slides.modules.language = ["en"];
 ```
+
 ### Transition
 * Uses animated transition effect when switching slides
 * Default configuration:

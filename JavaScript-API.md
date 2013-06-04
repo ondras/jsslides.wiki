@@ -1,3 +1,5 @@
+Use these for your own modules.
+
 * `Slides.modules` - available modules and their configuration
 * `Slides.slides` - all slides (instances of a `Slide`)
 * `Slides.current` - currently displayed slide

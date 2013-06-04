@@ -58,7 +58,7 @@ Slides.modules.skin = "default";
 ```
 
 ### Language
-* Toggles content with respect to a currently selected language
+* Toggles content with respect to a currently selected language (use the "L" key)
 * Shows/hides elements with `lang=xx` attribute
 * Default configuration:
 ```js
@@ -72,3 +72,55 @@ Slides.modules.language = ["en"];
 Slides.modules.transition = "horizontal";
 ```
 * Available transitions: `none vertical horizontal blend corner`
+
+### Overview
+* Adds support for an overview mode (use the "O" key)
+* Default configuration:
+```js
+Slides.modules.overview = true;
+```
+
+### Help
+* Adds support for a help popup (use the "?" key)
+* Default configuration:
+```js
+Slides.modules.help = true;
+```
+
+### Fontsize
+* Adds support for switching font size (hit "B"igger, "S"maller, "N"ormal)
+* Default configuration:
+```js
+Slides.modules.fontsize = {
+  sizes: ["100%" ,"120%", "150%", "200%", "250%", "350%"],
+  normal: "150%"
+};
+```
+
+### Syntax
+* Implements syntax highlighting
+* Put code in `code[data-syntax=xx]` HTML
+* Default configuration:
+```js
+Slides.modules.syntax = true;
+```
+
+### Window
+* Offers a _Presenter's window_ on a second monitor
+* Displays metadata (current slide index, remaining time, comments (if available), next slide title)
+* Default configuration:
+```js
+Slides.modules.window = true;
+```
+
+### Touch
+* Implements support for touch-based control
+* Tap left/right part of screen; swipe horizontally/vertically; pinch to adjust font size
+* Default configuration:
+```js
+Slides.modules.touch = {
+  tap: true,
+  swipe: true,
+  pinch: true
+};
+```

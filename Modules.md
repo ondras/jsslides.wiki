@@ -14,8 +14,8 @@ To register new module, add `Slides.modules.YOURMODULE = YOURCONFIG;` to your HT
 * Creates and updates browser window title
 * Default configuration: `Slides.modules.title = "(%n) %t";`
 * Available template replacements:
-  * %t = Presentation title
-  * %s = Current slide's title
-  * %n = Current slide's number
-  * %c = Total slide count
+  * `%t` = Presentation title
+  * `%s` = Current slide's title
+  * `%n` = Current slide's number
+  * `%c` = Total slide count
 

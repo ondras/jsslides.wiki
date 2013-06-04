@@ -1,0 +1,1 @@
+These HTML/CSS markup bits are automatically recognized:

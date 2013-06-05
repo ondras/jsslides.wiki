@@ -29,7 +29,7 @@ Slides.modules.title = "(%n) %t";
   * `%c` = Total slide count
 
 ### Progress
-* Maintains an element with progress information and adjust its width
+* Maintains an element (`div#progress`) with progress information and adjust its width (100% at the last slide)
 * Progress node will be appended to a parent node specified by a CSS selector
 * Default configuration:
 ```js
@@ -40,7 +40,7 @@ Slides.modules.progress = {
 ```
 
 ### Time
-* Maintains an element and adjust its width based on an expected presentation duration
+* Maintains an empty element (`div#time`) and adjust its width based on an expected presentation duration
 * Time node will be appended to a parent node specified by a CSS selector
 * Default configuration:
 ```js
@@ -51,7 +51,7 @@ Slides.modules.time = {
 ```
 
 ### Skin
-* Applies a stylesheet
+* Applies a stylesheet, located at `slides/skin/SKINNAME/skin.css`
 * Default configuration:
 ```js
 Slides.modules.skin = "default";
@@ -60,6 +60,7 @@ Slides.modules.skin = "default";
 ### Language
 * Toggles content with respect to a currently selected language (use the "L" key)
 * Shows/hides elements with `lang=xx` attribute
+* The first language specified in module configuration is the default one
 * Default configuration:
 ```js
 Slides.modules.language = ["en"];
@@ -100,6 +101,7 @@ Slides.modules.fontsize = {
 ### Syntax
 * Implements syntax highlighting
 * Put code in `code[data-syntax=xx]` HTML
+* Supported languages: **js**, **xml** (use for HTML), **css**, **shell**
 * Default configuration:
 ```js
 Slides.modules.syntax = true;

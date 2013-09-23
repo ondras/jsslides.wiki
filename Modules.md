@@ -126,3 +126,20 @@ Slides.modules.touch = {
   pinch: true
 };
 ```
+
+### Firebase
+* Acts as a [Firebase](https://www.firebase.com/) client
+* Used to synchronize navigation across multiple browsers
+* Please read the [Synchronization](wiki/Synchronization) document to learn about how this works
+* Default configuration:
+```js
+/* this module is disabled by default */
+```
+### Remote
+* Hides all slides; shows control buttons
+* To be used on a cell phone as a remote control app; has little sense without the Firebase module
+* Append "?remote" to URL to enable this module
+* Default configuration:
+```js
+Slides.modules.remote = true;
+```

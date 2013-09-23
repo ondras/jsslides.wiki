@@ -139,7 +139,7 @@ Slides.modules.touch = {
 ### Remote
 * Hides all slides; shows control buttons
 * To be used on a cell phone as a remote control app; has little sense without the Firebase module
-* Append "?remote" to URL to enable this module
+* Append `?remote` to URL to enable this module
 * Default configuration:
 ```js
 Slides.modules.remote = true;

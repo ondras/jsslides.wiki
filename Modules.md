@@ -130,7 +130,7 @@ Slides.modules.touch = {
 ### Firebase
 * Acts as a [Firebase](https://www.firebase.com/) client
 * Used to synchronize navigation across multiple browsers
-* Please read the [Synchronization] document to learn about how this works
+* Please read the [Synchronization](Synchronization) document to learn about how this works
 * Default configuration:
 ```js
 /* this module is disabled by default */

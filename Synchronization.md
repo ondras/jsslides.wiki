@@ -2,8 +2,8 @@ The Firebase module provides synchronization with a remote DB backend; this allo
 
 Setting this up is pretty easy and straightforward. You will need to perform these steps:
 
-1. Get a [Firebase](https://www.firebase.com/) account. There is no need to register one; you can login with an existing GitHub account
-1. Configure the Firebase module:
+* Get a [Firebase](https://www.firebase.com/) account. There is no need to register one; you can login with an existing GitHub account
+* Configure the Firebase module:
 ```js
 Slides.modules.firebase = {
 	url: "https://youraccount.firebaseio.com/slides",
@@ -11,6 +11,7 @@ Slides.modules.firebase = {
 	auth: "github"
 }
 ```
-1. The `write:true` option causes this presentation to act as a master, propagating local slide changes to the remote database.
+* The `write:true` option causes this presentation to act as a master, propagating local slide changes to the remote database.
 
+### Security
 1. If you want 

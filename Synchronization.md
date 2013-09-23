@@ -10,7 +10,7 @@ Slides.modules.firebase = {
 	write: true
 }
 ```
-* The `write: true` option causes this presentation to act as a master, propagating local slide changes to the remote database.
+* The `write: true` option causes this presentation to act as a master, propagating local slide changes to the remote database. If you want a presentation to act as a slave, specify `write: false` instead.
 
 ### Security
 You will probably want to restrict the database access so only certain users are allowed to modify it (you do not want any fellow hackers to control your presentation, right?). To make this happen:

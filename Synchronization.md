@@ -7,11 +7,28 @@ Setting this up is pretty easy and straightforward. You will need to perform the
 ```js
 Slides.modules.firebase = {
 	url: "https://youraccount.firebaseio.com/slides",
-	write: true,
-	auth: "github"
+	write: true
 }
 ```
-* The `write:true` option causes this presentation to act as a master, propagating local slide changes to the remote database.
+* The `write: true` option causes this presentation to act as a master, propagating local slide changes to the remote database.
 
 ### Security
-1. If you want 
+You will probably want to restrict the database access so only certain users are allowed to modify it (you do not want any fellow hackers to control your presentation, right?). To make this happen:
+
+1. Modify the [security rules](https://www.firebase.com/docs/security/security-rules.html) of your Firebase as follows:
+```js
+{
+  "rules": {
+    ".read": true,
+    "slides": {
+      ".write": "auth.username == 'youruser'"
+    }
+  }
+}
+```
+1. Specify the desired authentication method in the Firebase module config:
+```js
+Slides.modules.firebase.auth = "github";
+```
+
+For a list of available authentication methods, please check the [Firebase documentation](https://www.firebase.com/docs/security/simple-login-overview.html).

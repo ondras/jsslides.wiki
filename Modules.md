@@ -127,6 +127,16 @@ Slides.modules.touch = {
 };
 ```
 
+### Auto
+* Automatically switches to next slide after a given time limit expires
+* Time limit is specified in milliseconds
+* Default configuration:
+```js
+Slides.modules.auto = {
+  limit: 0
+};
+```
+
 ### Firebase
 * Acts as a [Firebase](https://www.firebase.com/) client
 * Used to synchronize navigation across multiple browsers

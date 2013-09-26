@@ -45,7 +45,7 @@ Slides.modules.progress = {
 * Default configuration:
 ```js
 Slides.modules.time = {
-  length: 10*60*1000,
+  remaining: 10*60*1000,
   parent: "footer"
 };
 ```

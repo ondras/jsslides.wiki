@@ -129,6 +129,7 @@ Slides.modules.touch = {
 
 ### Auto
 * Automatically switches to next slide after a given time limit expires
+* Useful for "Ignite" talks
 * Time limit is specified in milliseconds
 * Default configuration:
 ```js

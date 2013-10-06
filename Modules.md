@@ -140,7 +140,7 @@ Slides.modules.auto = {
 
 ### Firebase
 * Acts as a [Firebase](https://www.firebase.com/) client
-* Used to synchronize navigation across multiple browsers
+* Used to synchronize navigation across multiple browsers; tested in Firefox and Chrome (both desktop and mobile)
 * Please read the [Synchronization](Synchronization) document to learn about how this works
 * Default configuration:
 ```js

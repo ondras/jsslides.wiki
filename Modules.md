@@ -155,3 +155,14 @@ Slides.modules.auto = {
 ```js
 Slides.modules.remote = true;
 ```
+
+### Mouse
+* Enables navigation by mouse clicks
+* Default configuration:
+```js
+Slides.modules.mouse = "";
+```
+* Available values:
+  * `x` to navigate by clicking in left/right parts of the screen
+  * `y` to navigate by clicking in top/bottom parts of the screen
+  * `button` to navigate by clicking left/right mouse buttons

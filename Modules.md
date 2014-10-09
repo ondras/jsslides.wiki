@@ -138,6 +138,18 @@ Slides.modules.auto = {
 };
 ```
 
+### Sound
+* Plays sound when a slide/section becomes active
+* Describe sounds via
+```html
+<section class="slide" data-sound="/path/to/sound.file">
+<whatever class="section" data-sound="/path/to/sound.file">
+```
+* Default configuration:
+```js
+Slides.modules.sound = true;
+```
+
 ### Firebase
 * Acts as a [Firebase](https://www.firebase.com/) client
 * Used to synchronize navigation across multiple browsers; tested in Firefox and Chrome (both desktop and mobile)

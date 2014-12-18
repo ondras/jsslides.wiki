@@ -107,6 +107,15 @@ Slides.modules.fontsize = {
 Slides.modules.syntax = true;
 ```
 
+### Markdown
+* Allows writing slide sections with Markdown
+* Put your markdown code in any element with `data-format="markdown"`
+* Load the module by adding `Slides.modules.markdown = true` to your configuration
+* Default configuration:
+```js
+/* this module is disabled by default */
+```
+
 ### Window
 * Offers a _Presenter's window_ on a second monitor
 * Displays metadata (current slide index, remaining time, comments (if available), next slide title)

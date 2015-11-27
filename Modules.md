@@ -187,3 +187,13 @@ Slides.modules.mouse = "";
   * `x` to navigate by clicking in left/right parts of the screen
   * `y` to navigate by clicking in top/bottom parts of the screen
   * `button` to navigate by clicking left/right mouse buttons
+
+### Numbering
+* Implements automatic numbering via CSS counters
+* Pick your numbering scheme with `<body data-numbering="slide">` or `<body data-numbering="chapter">`
+* For chapter-based numbering, use `<section class="slide chapter">`
+* To skip a slide, use `<section class="slide" data-numbering="skip">`
+* Default configuration:
+```js
+Slides.modules.numbering = true;
+```

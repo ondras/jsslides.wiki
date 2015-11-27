@@ -27,6 +27,7 @@ Slides.modules.title = "(%n) %t";
   * `%s` = Current slide's title
   * `%n` = Current slide's number
   * `%c` = Total slide count
+  * Additional expressions are allowed using curly braces, i.e. `%{n+3}`
 
 ### Progress
 * Maintains an element (`div#progress`) with progress information and adjust its width (100% at the last slide)
